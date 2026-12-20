@@ -22,7 +22,7 @@
 I'm a student at Kenyatta University pursuing education, and I'm growing as a developer on the side. I enjoy building clean, simple interfaces and learning something new every day.
 
 - 🌱 Currently learning **TypeScript** and **React**
-- 💼 Portfolio: [your-portfolio.netlify.app](https://your-portfolio.netlify.app)
+- 💼 Portfolio: [your-portfolio.netlify.app](https://Gracemashudi3-sys-dev-portfolio.netlify.app)
 - 🎓 Studying at **Kenyatta University**
 - 📫 Reach me at **gracemashudi3@gmail.com**
 
